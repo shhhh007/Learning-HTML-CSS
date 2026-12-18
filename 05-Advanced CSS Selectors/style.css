@@ -1,0 +1,9 @@
+input[type="email"] {
+    border: 1px solid red;   
+}
+h2 + p {
+    color: blue;
+}
+h2 ~ p {
+    color: green;
+}
