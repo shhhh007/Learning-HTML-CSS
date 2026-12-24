@@ -1,0 +1,23 @@
+body {
+    background-color: #2e0101;
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+}
+
+
+p {
+    margin-bottom: 20px;
+}
+
+
+h2 {
+    padding-top: 10px;
+}
+
+.intro  {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 20px;
+}

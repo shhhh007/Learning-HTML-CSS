@@ -13,4 +13,3 @@ My programming learning journey.
 ## Progress
 
 Learning HTML and CSS through practical exercises, projects, tests, and daily commits.
-
