@@ -1,0 +1,48 @@
+body {
+  background: gray;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: sans-serif;
+}
+
+.block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  margin: 16px;
+  background: #fff;
+  font-size: 32px;
+}
+
+.html-color {
+ color: #000000;
+ background: #c9bf44;
+  
+}
+
+.hex-color {
+  background: #30a192;
+}
+
+.rgb-color {
+   background: rgb(255, 0, 0);
+}
+
+.rgba-color {
+   background: rgb(255, 0, 0, 0.5);
+}
+
+.hsl-color {
+  background: hsl(118, 100%, 50%);
+}
+
+.hsla-color {
+  background: hsl(118, 100%, 50%, 0.5);
+}
+
+.image {
+  background url("image.png")
+  background-size: cover;
+}
