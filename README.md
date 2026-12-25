@@ -9,6 +9,9 @@ My programming learning journey.
 - 03 CSS Nesting
 - 04 HTML & CSS Project
 - 05 Advanced CSS Selectors
+- 06 My developer journey
+- 07 Text & Typography Practice
+- 08 CSS Colors & Backgrounds Practice
 
 ## Progress
 

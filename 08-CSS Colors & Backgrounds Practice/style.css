@@ -43,6 +43,6 @@ body {
 }
 
 .image {
-  background url("image.png")
+  background: url("image.png");
   background-size: cover;
 }
