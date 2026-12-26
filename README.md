@@ -12,6 +12,8 @@ My programming learning journey.
 - 06 My developer journey
 - 07 Text & Typography Practice
 - 08 CSS Colors & Backgrounds Practice
+- 09 CSS (Box Model)
+- 10 CSS Float
 
 ## Progress
 
