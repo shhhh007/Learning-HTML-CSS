@@ -14,6 +14,11 @@ My programming learning journey.
 - 08 CSS Colors & Backgrounds Practice
 - 09 CSS (Box Model)
 - 10 CSS Float
+- 11 HTML Structure & CSS Text Styling
+- 12 CSS Positioning & Padding Practice
+- 13 Final Project — Comprehensive HTML & CSS Skills Assessment
+
+
 
 ## Progress
 
