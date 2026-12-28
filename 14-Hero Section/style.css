@@ -1,14 +1,11 @@
-.intro {
-    background-image: url(img/image-bg.jpg);
-    background-size: cover;
-    background-position: center;
-}
-
-
 .wrapper {
     max-width: 1219px;
     margin: auto;
     padding: 0 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
 
 
@@ -17,4 +14,16 @@
     background-size: cover;
     background-position: center;
     height: 100vh;
+}
+
+.intro_title {
+    font-size: 72px;
+    color: white;
+    font-weight: bold; 
+}
+
+.intro_subtitle {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
 }
