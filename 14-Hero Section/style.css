@@ -5,3 +5,16 @@
 }
 
 
+.wrapper {
+    max-width: 1219px;
+    margin: auto;
+    padding: 0 55px;
+}
+
+
+.intro {
+    background-image: url("img/intro-bg.avif");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
