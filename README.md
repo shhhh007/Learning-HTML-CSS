@@ -17,6 +17,7 @@ My programming learning journey.
 - 11 HTML Structure & CSS Text Styling
 - 12 CSS Positioning & Padding Practice
 - 13 Final Project — Comprehensive HTML & CSS Skills Assessment
+- 14 Hero Section
 
 
 
